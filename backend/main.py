@@ -7,6 +7,8 @@ from statsmodels.tsa.arima.model import ARIMA
 import pandas as pd
 import numpy as np
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 # -------------------------
